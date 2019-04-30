@@ -11,7 +11,7 @@ _Good Luck！ Have Fun!_
 
 ***
 
-## **what is alittlebunny ?**
+## **What is the Prophet model ?**
 
 The objective of the experiment is to find a high probability (50%) buying opportunity point.
 
