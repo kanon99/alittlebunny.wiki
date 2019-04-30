@@ -22,3 +22,15 @@ High-frequency trading experiment: We should find a high-frequency trading strat
 Note: The profit-loss ratio of 1:3 should be set at the point of high probability rise.
 
 An example: Ordering at the low point of high frequency K-line on a very short line with a probability of rising, stopping loss of $10, can make a profit of $30. If there is a probability of more than 80%, it will make a profit of $30. The probability here can be a range: 50% to 100%, that is, there is a probability of 50% or 50% to have a profit expectation.
+
+1. Find out the high probability profit pattern according to the statistical results (e.g. the probability of point rise and fall, the probability value must be more than 50%).
+
+> 50% 51% 52% 53% 55% 60% 65% 70% 80% 85% 90% 95%.
+
+2. Observing the maximum P value under different P/L values and different probabilities by using a certain P/L value
+
+P/L = 7:1, 6:1, 5:1, 4:1, 3:1, 2:1
+
+3. The correlation between the calculation of K-line shape probability and the setting of stop loss can be seen that the red area is the loss area of warehouse position.
+
+
