@@ -1,0 +1,2 @@
+I'm going to explore high-frequency trading.
+In practice, it has been proved that profits from price changes can be obtained by using effective methods. Further exploration to find our favourable trading opportunities
