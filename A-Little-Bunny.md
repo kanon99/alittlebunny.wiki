@@ -6,14 +6,17 @@ _In daily foreign exchange transactions, we believe that there will be some hidd
 
 _Good Luck！ Have Fun!_
 
+***
 
-
+note:
 "The Aussie dollar reached a stable level of 0.7. On the day when the US dollar continued to break through 98 + US dollars, the AUDUSD short-term fell below 0.7 and pulled back quickly. It shows that the Bulls below 0.7 are extremely strong. After the warehouse is built, the stop position should be adjusted to above the opening line in time after the list has made profits. First of all, the profit should be ensured and the cost should be maintained. If the subsequent market turns downward, these paperback lists will be knocked out. This shows that in the downward correction of the market, multiple warehouses should be established immediately under the previous flat-copy single point, but the warehouse position is lower than the previous price. When the price comes to a lower level, the warehouse can be built at a lower position and a new stop-loss position can be set. The way of building warehouse should be pyramid warehouse , 1 hand - 0.7 hand - 0.4 hand - 0.1 hand.  ect."
-
 
 ***
 
+
+
 ## **What is the Prophet model ?**
+
 
 The objective of the experiment is to find a high probability (50%) buying opportunity point.
 
@@ -36,7 +39,9 @@ P/L = 7:1, 6:1, 5:1, 4:1, 3:1, 2:1
 3. The correlation between the calculation of K-line shape probability and the setting of stop loss can be seen that the red area is the loss area of warehouse position.
 
 
+
 ## ** GAME OVER ? WTF ? **
+
 
 This is a real painful experience, the explosion of foreign exchange trading. Burst storehouse basically has a few kinds of forms
 
@@ -45,3 +50,5 @@ This is a real painful experience, the explosion of foreign exchange trading. Bu
 2, stop loss too many times, and then overconfidence in the same direction to re-order, the end of the game.
 
 3. Small stops should correspond to small time periods, such as 5-minute periods, 10-minute periods, and 1-hour periods, rather than 4-hour periods and daily averages
+
+
