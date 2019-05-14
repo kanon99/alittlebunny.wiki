@@ -53,3 +53,6 @@ _This is a real painful experience, the explosion of foreign exchange trading. B
 
 
 
+## ** It's time to start **
+
+
