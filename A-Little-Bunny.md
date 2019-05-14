@@ -47,10 +47,9 @@ _This is a real painful experience, the explosion of foreign exchange trading. B
 
 1, In the case of no set stop loss burst, the game is over.
 
-2, Stop loss too many times, and then overconfidence in the same direction to re-order, the end of the game.
+2, Stop loss too many times, and then overconfidence in the same direction to re-order, the game is over.
 
-3, Small stops should correspond to small time periods, such as 5-minute periods, 10-minute periods, and 1-hour periods.
-
+3, Small stops should correspond to small time periods, such as 5-minute periods, 10-minute periods, and 1-hour periods. 
 
 
 ## ** It's time to start **
