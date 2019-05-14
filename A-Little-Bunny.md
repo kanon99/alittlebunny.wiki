@@ -56,5 +56,5 @@ _This is a real painful experience, the explosion of foreign exchange trading. B
 ## ** It's time to start **
 
 
-I find a automatic robot call 'forex robot' . when I download and try to modeling the original function , sometimes good and sometimes bad . now, I try to modify the original code and setting stop loss .
+I find a automatic robot call 'forex robot'[https://ctrader.com/] . when I download and try to modeling the original function , sometimes good and sometimes bad . now, I try to modify the original code and setting stop loss .
 coming soon...
