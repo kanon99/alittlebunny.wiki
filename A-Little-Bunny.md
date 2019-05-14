@@ -36,3 +36,12 @@ P/L = 7:1, 6:1, 5:1, 4:1, 3:1, 2:1
 3. The correlation between the calculation of K-line shape probability and the setting of stop loss can be seen that the red area is the loss area of warehouse position.
 
 
+## ** GAME OVER ? WTF ? **
+
+This is a real painful experience, the explosion of foreign exchange trading. Burst storehouse basically has a few kinds of forms
+
+1, in the case of no set stop loss burst, the game is over.
+
+2, stop loss too many times, and then overconfidence in the same direction to re-order, the end of the game.
+
+3. Small stops should correspond to small time periods, such as 5-minute periods, 10-minute periods, and 1-hour periods, rather than 4-hour periods and daily averages
